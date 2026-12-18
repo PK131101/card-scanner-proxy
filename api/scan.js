@@ -72,7 +72,7 @@ Return ONLY a valid JSON object with NO extra text, NO markdown, NO backticks:
         'anthropic-version': '2023-06-01'
       },
       body: JSON.stringify({
-       model: 'claude-sonnet-5-5',
+       model: 'claude-sonnet-4-6',
         max_tokens: 1024,
         temperature: 0,
         messages: [{ role: 'user', content: imageContent }]
